@@ -12,8 +12,8 @@ export default function Footer() {
         <div className={styles.top}>
           <div className={styles.brand}>
             <Link to="/" className={styles.logo}>
-              <span className={styles.logoMark}>AC</span>
-              <span>Alex Carter</span>
+              <span className={styles.logoMark}>KE</span>
+              <span>{personal.name}</span>
             </Link>
             <p className={styles.tagline}>
               Building premium digital experiences,<br />one line at a time.
@@ -58,7 +58,7 @@ export default function Footer() {
         </div>
 
         <div className={styles.bottom}>
-          <p className={styles.copy}>© {year} Alex Carter. All rights reserved.</p>
+          <p className={styles.copy}>© {year} {personal.name}. All rights reserved.</p>
           <p className={styles.status}>
             <span className={styles.dot} aria-hidden="true" />
             Available for new projects

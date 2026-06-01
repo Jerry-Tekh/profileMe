@@ -2,14 +2,15 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FiGithub, FiLinkedin, FiTwitter, FiMail, FiSend, FiCheck } from 'react-icons/fi';
 import { personal } from '../data';
+import SEO from '../components/seo/SEO';
 import SectionHeader from '../components/ui/SectionHeader';
 import styles from './Contact.module.css';
 
 const socials = [
   { icon: <FiMail size={20} />, label: 'Email', value: personal.email, href: `mailto:${personal.email}` },
-  { icon: <FiGithub size={20} />, label: 'GitHub', value: 'github.com/alexcarter', href: personal.github },
-  { icon: <FiLinkedin size={20} />, label: 'LinkedIn', value: 'linkedin.com/in/alexcarter', href: personal.linkedin },
-  { icon: <FiTwitter size={20} />, label: 'Twitter / X', value: '@alexcarter', href: personal.twitter },
+  { icon: <FiGithub size={20} />, label: 'GitHub', value: 'github.com/kufreeebebe', href: personal.github },
+  { icon: <FiLinkedin size={20} />, label: 'LinkedIn', value: 'linkedin.com/in/kufree-ebebe', href: personal.linkedin },
+  { icon: <FiTwitter size={20} />, label: 'Twitter / X', value: '@kufreeebebe', href: personal.twitter },
 ];
 
 export default function Contact() {
@@ -45,8 +46,15 @@ export default function Contact() {
   };
 
   return (
-    <section className={styles.page}>
-      <div className={styles.inner}>
+    <>
+      <SEO
+        title="Contact"
+        path="/contact"
+        description="Contact Kufree Ebebe for React Native, Expo, iOS, Android, mobile app development, platform integrations, and App Store launch support."
+        keywords={['contact mobile developer', 'hire React Native developer', 'mobile app consultant']}
+      />
+      <section className={styles.page}>
+        <div className={styles.inner}>
         <SectionHeader
           label="Contact"
           title="Let's build mobile apps"
@@ -151,8 +159,9 @@ export default function Contact() {
             </AnimatePresence>
           </div>
         </div>
-      </div>
-    </section>
+        </div>
+      </section>
+    </>
   );
 }
 

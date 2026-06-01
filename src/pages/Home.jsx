@@ -8,6 +8,7 @@ import Testimonials from '../components/sections/Testimonials';
 import FeaturedProjects from '../components/sections/FeaturedProjects';
 import ServicesSection from '../components/sections/ServicesSection';
 import CTASection from '../components/sections/CTASection';
+import SEO from '../components/seo/SEO';
 import SectionHeader from '../components/ui/SectionHeader';
 import styles from './Home.module.css';
 
@@ -75,6 +76,12 @@ function TimelineItem({ item, index }) {
 export default function Home() {
   return (
     <>
+      <SEO
+        title="Mobile Application Developer"
+        path="/"
+        description="Kufree Ebebe builds mobile-first applications with React Native, Expo, TypeScript, native integrations, smooth UX, and production-ready App Store releases."
+        keywords={['Kufree Ebebe portfolio', 'mobile app developer portfolio', 'React Native portfolio']}
+      />
       <Hero />
       <SkillsMarquee />
 

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { projects } from '../data';
+import SEO from '../components/seo/SEO';
 import SectionHeader from '../components/ui/SectionHeader';
 import ProjectCard from '../components/ui/ProjectCard';
 import styles from './Projects.module.css';
@@ -13,8 +14,15 @@ export default function Projects() {
   const filtered = projects.filter(p => p.category === 'mobile');
 
   return (
-    <section className={styles.page}>
-      <div className={styles.inner}>
+    <>
+      <SEO
+        title="Mobile Projects"
+        path="/projects"
+        description="Explore mobile app projects by Kufree Ebebe, including React Native, Expo, TypeScript, HealthKit, Google Fit, payments, and mobile analytics work."
+        keywords={['mobile app projects', 'React Native projects', 'Expo projects', 'iOS Android portfolio']}
+      />
+      <section className={styles.page}>
+        <div className={styles.inner}>
         <SectionHeader
           label="Portfolio"
           title="Mobile Projects"
@@ -47,7 +55,8 @@ export default function Projects() {
             <p>No projects in this category yet.</p>
           </div>
         )}
-      </div>
-    </section>
+        </div>
+      </section>
+    </>
   );
 }

@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { HiSun, HiMoon, HiMenuAlt3, HiX } from 'react-icons/hi';
 import { useTheme } from '../../context/ThemeContext';
+import { personal } from '../../data';
 import styles from './Navbar.module.css';
 
 const links = [
@@ -65,9 +66,9 @@ export default function Navbar() {
     >
       <div className={styles.inner}>
         {/* Logo */}
-        <Link to="/" className={styles.logo} aria-label="Alex Carter – Home">
-          <span className={styles.logoMark}>AC</span>
-          <span className={styles.logoText}>Alex Carter</span>
+        <Link to="/" className={styles.logo} aria-label={`${personal.name} - Home`}>
+          <span className={styles.logoMark}>KE</span>
+          <span className={styles.logoText}>{personal.name}</span>
         </Link>
 
         {/* Desktop links */}

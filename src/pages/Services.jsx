@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { services } from '../data';
+import SEO from '../components/seo/SEO';
 import SectionHeader from '../components/ui/SectionHeader';
 import CTASection from '../components/sections/CTASection';
 import styles from './Services.module.css';
@@ -15,6 +16,12 @@ const process = [
 export default function Services() {
   return (
     <>
+      <SEO
+        title="Mobile App Services"
+        path="/services"
+        description="Mobile app development services from Kufree Ebebe, covering React Native apps, Expo builds, native integrations, performance optimization, and app release support."
+        keywords={['mobile app development services', 'React Native services', 'Expo app development', 'mobile performance optimization']}
+      />
       <section className={styles.page}>
         <div className={styles.inner}>
           <SectionHeader

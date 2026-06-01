@@ -1,4 +1,4 @@
-# Alex Carter — Premium Portfolio
+# Kufree Ebebe — Premium Portfolio
 
 A world-class software developer portfolio built with React, Framer Motion, and Vite.
 
