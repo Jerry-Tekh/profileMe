@@ -1,0 +1,107 @@
+.section {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+  overflow: hidden;
+}
+
+.header {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 5vw, 4rem);
+}
+
+.marqueeWrapper {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0;
+  margin: 2rem 0;
+}
+
+.fade {
+  position: absolute;
+  top: 0; bottom: 0; left: 0;
+  width: 200px;
+  background: linear-gradient(to right, var(--bg), transparent);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.fadeRight {
+  position: absolute;
+  top: 0; bottom: 0; right: 0;
+  width: 200px;
+  background: linear-gradient(to left, var(--bg), transparent);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.track {
+  overflow: hidden;
+}
+
+.list {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+}
+
+.list:hover {
+  animation-play-state: paused;
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  cursor: default;
+}
+
+.chip:hover {
+  background: var(--surface-strong);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 5vw, 4rem);
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.legendDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}

@@ -1,0 +1,151 @@
+/* Philosophy */
+.philosophy {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+  background: var(--surface);
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 5vw, 4rem);
+}
+
+.philoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.philoCard {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.philoCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-3d);
+}
+
+.philoIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  background: var(--highlight-soft);
+  color: var(--highlight);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.philoTitle {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.philoBody {
+  font-size: 0.9rem;
+  color: var(--paragraph);
+  line-height: 1.7;
+}
+
+/* Timeline */
+.timelineSection {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+}
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0 0 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--border);
+  transform: translateX(-50%);
+}
+
+.timelineItem {
+  position: relative;
+  width: 48%;
+  padding-bottom: 2rem;
+}
+
+.timelineItem.left  { align-self: flex-start; padding-right: 3rem; text-align: right; }
+.timelineItem.right { align-self: flex-end;   padding-left: 3rem;  text-align: left; }
+
+.timelineDot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px var(--primary);
+  top: 0.75rem;
+}
+
+.left  .timelineDot { right: -7px; }
+.right .timelineDot { left:  -7px; }
+
+.timelineCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.timelineCard:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.timelineYear {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.timelineEvent {
+  font-size: 0.9rem;
+  color: var(--text);
+  font-weight: 600;
+  margin-top: 0.3rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .philoGrid { grid-template-columns: 1fr; }
+
+  .timeline::before { left: 20px; }
+
+  .timelineItem {
+    width: 100%;
+    padding-left: 3rem !important;
+    padding-right: 0 !important;
+    text-align: left !important;
+    align-self: auto !important;
+  }
+
+  .left  .timelineDot,
+  .right .timelineDot { left: 13px; right: auto; }
+}

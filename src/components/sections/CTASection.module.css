@@ -1,0 +1,131 @@
+.section {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 5vw, 4rem);
+  position: relative;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.blob1 {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: rgba(255, 76, 41, 0.15);
+  border-radius: 50%;
+  filter: blur(80px);
+  top: -50%;
+  left: -5%;
+}
+
+.blob2 {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: rgba(0, 150, 136, 0.1);
+  border-radius: 50%;
+  filter: blur(80px);
+  bottom: -30%;
+  right: 5%;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: clamp(3rem, 6vw, 5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+  box-shadow: var(--shadow-3d);
+  overflow: hidden;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  background: var(--highlight-soft);
+  color: var(--highlight);
+  border-radius: 100px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  max-width: 600px;
+  line-height: 1.1;
+}
+
+.description {
+  font-size: 1rem;
+  color: var(--paragraph);
+  max-width: 480px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.primaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 2rem;
+  background: var(--primary);
+  color: white;
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.primaryBtn:hover {
+  background: var(--primary-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(255, 76, 41, 0.4);
+}
+
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.75rem;
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text);
+  transition: all 0.2s ease;
+}
+
+.secondaryBtn:hover {
+  background: var(--surface-strong);
+  transform: translateY(-2px);
+}
